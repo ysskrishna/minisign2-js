@@ -1,4 +1,4 @@
-# minisign2
+# Minisign2 for JavaScript
 
 [![CI](https://github.com/ysskrishna/minisign2-js/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/minisign2-js/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/ysskrishna/minisign2-js?style=flat-square)](https://github.com/ysskrishna/minisign2-js/releases)
