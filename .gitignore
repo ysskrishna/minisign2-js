@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Interop harness (cloned and built locally)
+test/interop/go-minisign/
+test/interop/tmp/
+test/interop/interop
+test/interop/go.sum
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage
+coverage/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Package tarballs
+*.tgz

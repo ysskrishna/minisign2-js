@@ -1,0 +1,61 @@
+{
+  "name": "minisign2",
+  "version": "1.0.0",
+  "description": "Minisign 1 and Minisign 2 (post-quantum SLH-DSA) signatures for JavaScript: verify and sign .minisig2 and .minisig",
+  "type": "module",
+  "license": "MIT",
+  "author": "Y. Siva Sai Krishna",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ysskrishna/minisign2-js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ysskrishna/minisign2-js/issues"
+  },
+  "homepage": "https://github.com/ysskrishna/minisign2-js#readme",
+  "keywords": [
+    "minisign",
+    "minisign2",
+    "slh-dsa",
+    "sphincs",
+    "post-quantum",
+    "signature",
+    "ed25519",
+    "verify"
+  ],
+  "engines": {
+    "node": ">=20.19"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "minisign2": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "cli.js",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
+    "@noble/post-quantum": "^0.7.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
