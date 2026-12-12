@@ -1,0 +1,36 @@
+name: Node quality checks
+description: Install dependencies, run the tests, check the CLI, and check the package contents
+
+inputs:
+  node-version:
+    description: Node.js version
+    required: false
+    default: '22'
+
+runs:
+  using: composite
+  steps:
+    - name: Use Node.js
+      uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+      with:
+        node-version: ${{ inputs.node-version }}
+        cache: npm
+
+    - name: Install dependencies
+      run: npm ci
+      shell: bash
+
+    - name: Test
+      run: npm test
+      shell: bash
+
+    - name: CLI smoke test (verify a minisign 2.0 vector)
+      run: |
+        printf test > "$RUNNER_TEMP/test"
+        cp test/vectors/minisign.minisig2 "$RUNNER_TEMP/test.minisig2"
+        node cli.js -Vm "$RUNNER_TEMP/test" -P U0wP8J9gYC64AuwHQ6cR6e7fIqAmp4XY/Vj0pxUj9DGSMojSN/xBt/qz
+      shell: bash
+
+    - name: Check package contents
+      run: npm pack --dry-run
+      shell: bash
