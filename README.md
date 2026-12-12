@@ -11,7 +11,7 @@ Verify and create [Minisign](https://jedisct1.github.io/minisign/) signatures in
 
 Minisign 2 shipped on 4 Dec 2026, and `minisign -G` now makes SLH-DSA keys by default. Other npm packages only understand Ed25519 `.minisig` files, so they can't check anything signed with a new key. This package handles both formats, so a Node CLI, an Electron or Tauri updater, or a release pipeline keeps verifying downloads after the switch.
 
-Also available for Python: [minisign2 on PyPI](https://pypi.org/project/minisign2/) ([repository](https://github.com/ysskrishna/minisign2)).
+Also available for Python: [Minisign2 on PyPI](https://pypi.org/project/minisign2/) ([repository](https://github.com/ysskrishna/minisign2)).
 
 ## Features
 
@@ -98,7 +98,7 @@ npm test
 
 ## Built and maintained by
 
-minisign2 is built and maintained by:
+Minisign2 for JavaScript is built and maintained by:
 
 | | Name | GitHub | Role |
 |---|------|--------|------|
