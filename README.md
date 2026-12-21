@@ -4,6 +4,8 @@
 [![GitHub release](https://img.shields.io/github/v/release/ysskrishna/minisign2-js?style=flat-square)](https://github.com/ysskrishna/minisign2-js/releases)
 [![npm version](https://img.shields.io/npm/v/minisign2.svg?style=flat-square)](https://www.npmjs.com/package/minisign2)
 [![npm downloads](https://img.shields.io/npm/dm/minisign2.svg?style=flat-square)](https://www.npmjs.com/package/minisign2)
+[![Context7](https://img.shields.io/badge/Context7-docs-18181B)](https://context7.com/ysskrishna/minisign2-js)
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-ask-18181B)](https://deepwiki.com/ysskrishna/minisign2-js)
 [![License: MIT](https://img.shields.io/github/license/ysskrishna/minisign2-js.svg?style=flat-square)](LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
