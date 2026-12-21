@@ -6,6 +6,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and thi
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-22
+
 ### Added
 
 - Add Context7 and DeepWiki documentation badges to the README.
@@ -30,6 +32,7 @@ First release. Implements the Minisign 2 signature format (minisign 2.0, 2026-12
 - `minisign2 -Vm` CLI to verify a file against a public key
 - TypeScript types
 
-[Unreleased]: https://github.com/ysskrishna/minisign2-js/compare/v1.0.1...HEAD
+[Unreleased]: https://github.com/ysskrishna/minisign2-js/compare/v1.0.2...HEAD
+[1.0.2]: https://github.com/ysskrishna/minisign2-js/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/ysskrishna/minisign2-js/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/ysskrishna/minisign2-js/releases/tag/v1.0.0

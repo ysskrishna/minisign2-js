@@ -1,6 +1,6 @@
 {
   "name": "minisign2",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Minisign 1 and Minisign 2 (post-quantum SLH-DSA) signatures for JavaScript: verify and sign .minisig2 and .minisig",
   "type": "module",
   "license": "MIT",
